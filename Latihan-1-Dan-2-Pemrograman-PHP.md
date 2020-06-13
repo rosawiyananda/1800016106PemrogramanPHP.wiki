@@ -21,8 +21,17 @@ Langkah-langkah pengerjaan :
 
 ![image](https://user-images.githubusercontent.com/62321699/84562169-907ecb00-ad7c-11ea-9b5e-a27ce519e6c0.png)
 
-4. 
+4. kemudian buka browser Dan ketik dipencarian : localhost/OCA/latihan1.html tampilannya akan seperti gambar di bawah ini
+
 ![image](https://user-images.githubusercontent.com/62321699/84564469-2c640300-ad8c-11ea-9c19-3ef6d01057b0.png)
+
+5. Kemudian isi kolom yang kosong sesuai data diri dan kirim. hasilnya akan seperti gambar dibawah ini
+
 ![image](https://user-images.githubusercontent.com/62321699/84564480-41d92d00-ad8c-11ea-96cf-788e141b0843.png)
+
+6. lakukan hal yang sama untuk latihan 2
+
 ![image](https://user-images.githubusercontent.com/62321699/84564486-4998d180-ad8c-11ea-839d-5b9155aaddc9.png)
+
 ![image](https://user-images.githubusercontent.com/62321699/84564499-5fa69200-ad8c-11ea-96bf-d7962b213d8e.png)
+9. SELESAI....
