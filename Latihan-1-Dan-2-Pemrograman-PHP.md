@@ -34,4 +34,11 @@ Langkah-langkah pengerjaan :
 ![image](https://user-images.githubusercontent.com/62321699/84564486-4998d180-ad8c-11ea-839d-5b9155aaddc9.png)
 
 ![image](https://user-images.githubusercontent.com/62321699/84564499-5fa69200-ad8c-11ea-96bf-d7962b213d8e.png)
+
+7. Upload file pada Github
+
+![image](https://user-images.githubusercontent.com/62321699/84565032-9ed6e200-ad90-11ea-96ad-a3063cdc7037.png)
+
+![image](https://user-images.githubusercontent.com/62321699/84565015-79e26f00-ad90-11ea-8858-629a681f933e.png)
+
 9. SELESAI....
